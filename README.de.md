@@ -24,7 +24,7 @@ Ein schlanker Android-TV-Launcher, den ich für meinen eigenen Android-Projektor
 
 Java, Android SDK
 
-### BocekStudio
+### [BocekStudio](https://github.com/ersin-simsek/BocekStudio-Showcase)
 
 Windows-Desktopanwendung, die Schnitt, Bildverbesserung, Untertitel und Stapelverarbeitung für meine Lernvideos zusammenführt.
 

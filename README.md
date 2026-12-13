@@ -24,7 +24,7 @@ A lightweight Android TV launcher I started for my own Android projector, with r
 
 Java, Android SDK
 
-### BocekStudio
+### [BocekStudio](https://github.com/ersin-simsek/BocekStudio-Showcase)
 
 A Windows desktop application that brings trimming, enhancement, subtitles and batch processing into my educational video workflow.
 

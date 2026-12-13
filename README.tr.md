@@ -24,7 +24,7 @@ Kendi Android projektörüm için geliştirmeye başladığım, kumandayla kulla
 
 Java, Android SDK
 
-### BocekStudio
+### [BocekStudio](https://github.com/ersin-simsek/BocekStudio-Showcase)
 
 Eğitici video hazırlarken kullandığım kesme, görüntü iyileştirme, altyazı ve toplu işleme adımlarını bir araya getiren Windows masaüstü uygulaması.
 
