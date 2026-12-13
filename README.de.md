@@ -1,72 +1,68 @@
-<p align="right">
-  <a href="./README.md">English</a> · <strong>Deutsch</strong>
-</p>
+[English](README.md) | [Türkçe](README.tr.md) | [Deutsch](README.de.md)
 
-# Hallo, ich bin Ersin Şimşek 👋
+# Hallo, ich bin Ersin Şimşek
 
-Ich studiere Computer Engineering an der Mersin University und habe internationale Studien- und Programmiererfahrung in Polen und Deutschland gesammelt. Meine Schwerpunkte liegen in der Softwareentwicklung, in Datenbanksystemen, im IT-Support und in der Entwicklung praktischer Lösungen für reale Anforderungen.
+Ich studiere Computer Engineering im dritten Studienjahr an der Universität Mersin in der Türkei.
 
-Neben meinem Studium entwickle ich Full-Stack- und Datenbankprojekte und erweitere kontinuierlich meine Kenntnisse in Java, Spring Boot, React und Softwaretests.
+Im Rahmen des Erasmus+-Programms habe ich in Polen studiert. Außerdem habe ich an der Piscine der 42 Berlin in Deutschland teilgenommen, einem intensiven, projektbasierten Programm zur Vermittlung und Bewertung von Programmierkenntnissen.
+
+Neben meiner praktischen Erfahrung in der IT-Abteilung meiner Universität arbeite ich an eigenen Softwareprojekten, die aus konkreten Problemen und Anforderungen meines Alltags entstehen.
+
+Meine Interessen liegen in der Softwareentwicklung, Computersystemen und Datenbankanwendungen. Derzeit suche ich Praktikumsmöglichkeiten, um praktische Erfahrungen zu sammeln und an realen technischen Projekten mitzuwirken.
 
 ## Ausgewählte Projekte
 
 ### [IT Asset & Maintenance Management System](https://github.com/ersin-simsek/it-asset-maintenance-system)
 
-Eine Full-Stack-Anwendung, die auf meinen praktischen Erfahrungen in der IT-Abteilung der Mersin University basiert. Sie bildet den vollständigen Lebenszyklus von IT-Geräten und Wartungsvorgängen ab.
+Webanwendung zur Erfassung von Geräten, Störungen, Reparaturen, Wartungsverläufen und Ersatzteilen, inspiriert von einem Arbeitsablauf in der IT-Abteilung meiner Universität.
 
-- Verwaltung von Gerätebestand, Status und Wartungshistorie
-- Prozesse für Annahme, Übergabe, Reparatur, Rückgabe und Wiedereröffnung
-- Erfassung von Ersatzteilen und Berechnung der Materialkosten
-- Java 17, Spring Boot, React und PostgreSQL
-- REST-API, Spring Data JPA und Eingabevalidierung
-- 24 automatisierte Backend- und Frontend-Tests
-- Swagger/OpenAPI-Dokumentation und Continuous Integration mit GitHub Actions
+Java 17, Spring Boot, React, PostgreSQL
+
+### [ErsinPro](https://github.com/ersin-simsek/ErsinPro-Launcher)
+
+Ein schlanker Android-TV-Launcher, den ich für meinen eigenen Android-Projektor begonnen habe. Er lässt sich per Fernbedienung steuern und anpassen.
+
+Java, Android SDK
+
+### BocekStudio
+
+Windows-Desktopanwendung, die Schnitt, Bildverbesserung, Untertitel und Stapelverarbeitung für meine Lernvideos zusammenführt.
+
+C#, WinForms, JavaScript, FFmpeg, Real-ESRGAN
 
 ### [Student Course Management System](https://github.com/ersin-simsek/student-course-management-system)
 
-Eine Oracle-APEX-Datenbankanwendung, die während meines Erasmus+-Studiums im Kurs Database Systems entwickelt wurde.
+Ein Kursprojekt in Oracle APEX zur Verwaltung von Studierenden, Kursanmeldungen und Studienleistungen.
 
-- Oracle SQL, PL/SQL und Oracle APEX
-- Relationales Datenbankdesign und CRUD-Operationen
-- Views, Trigger, Packages und Audit-Protokollierung
-- Interaktive Berichte, Dashboard-Karten und Diagramme
+Oracle APEX, Oracle SQL, PL/SQL
 
 ### [MovieTracker](https://github.com/ersin-simsek/movie-tracker)
 
-Eine responsive Anwendung zur Filmsuche und Verwaltung persönlicher Watchlists, entwickelt im Erasmus+-Kurs Web Applications Programming.
+Eine responsive Webanwendung aus einem Studienkurs für Filmsuche, Merklisten und Bewertungen. Die Daten bleiben im Browser.
 
-- HTML, CSS und JavaScript
-- Suche, Filterung und Sortierung
-- Watchlists, Bewertungen und persönliche Statistiken
-- Lokale Profile und Speicherung im Browser
-- [Live-Anwendung](https://ersin-simsek.github.io/movie-tracker/)
+HTML, CSS, JavaScript, Local Storage · [Live-Demo](https://ersin-simsek.github.io/movie-tracker/)
+
+## Ausbildung und Erfahrung
+
+- Universität Mersin — Computer Engineering, seit 09/2024
+- Rzeszów University of Technology, Polen — Erasmus+, 09/2025 – 06/2026
+- 42 Berlin, Deutschland — Piscine, 02/2026 – 03/2026
+- IT-Abteilung der Universität Mersin — Technischer Support (İŞKUR), 03/2025 – 06/2025
+- Lidya Enerji — Praktikum in Elektrotechnik und Elektronik, 08/2022 – 09/2022
+- Technische Universität Bursa — Studium der Elektrotechnik und Elektronik, 2018 – 2024, anschließend Hochschul- und Studiengangwechsel
 
 ## Technische Kenntnisse
 
-- **Backend:** Java, Spring Boot, REST-APIs, Spring Data JPA, Maven
-- **Frontend:** React, JavaScript, HTML5, CSS3, Responsive Webdesign
-- **Datenbanken:** PostgreSQL, Oracle Database, SQL, PL/SQL, Oracle APEX
-- **Tests und Dokumentation:** JUnit, Mockito, Vitest, Testing Library, Swagger/OpenAPI
-- **Werkzeuge:** Git, GitHub, GitHub Actions, IntelliJ IDEA, Visual Studio Code
-- **IT-Support:** Hardware-Fehlerbehebung, technischer Support und Systemwartung
-- **Weitere Programmiererfahrung:** C
-
-## Studium und Erfahrung
-
-- **Computer Engineering**, Mersin University — seit 2024
-- **Erasmus+ Computer Engineering**, Rzeszów University of Technology, Polen — 2025–2026
-- **42 Berlin Piscine**, Deutschland — intensives C-Programmieren und Problemlösung, Februar–März 2026
-- **IT Support Assistant**, IT-Abteilung der Mersin University — März–Juni 2025
-- Vorheriges Studium der **Elektrotechnik und Elektronik**, Bursa Technical University
+- **Programmierung** · C, Java, JavaScript, SQL, PL/SQL
+- **Softwareentwicklung** · Spring Boot, React, REST APIs
+- **Datenbanken** · PostgreSQL, Oracle Database, Oracle APEX
+- **Systeme und Werkzeuge** · Windows, Linux (Ubuntu/WSL), Git, GitHub, ADB, Logcat
+- **KI-gestützte Entwicklung** · OpenAI Codex
 
 ## Sprachen
 
-- Türkisch — Muttersprache
-- Englisch — B2
-- Deutsch — A2, derzeit Vorbereitung auf B1
-- Polnisch — A2
+Türkisch — Muttersprache · Englisch — B2 (zertifiziert) · Deutsch — A2 · Polnisch — A2
 
 ## Kontakt
 
-- [LinkedIn](https://www.linkedin.com/in/ersinsimsek1)
-- [E-Mail](mailto:ersin.simsek.cv@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ersinsimsek1) · [ersin.simsek.cv@gmail.com](mailto:ersin.simsek.cv@gmail.com)
