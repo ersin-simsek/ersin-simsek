@@ -2,66 +2,54 @@
 
 # Merhaba, ben Ersin Şimşek
 
-Mersin Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim.
+Mersin Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Polonya'da Erasmus+ kapsamında eğitim aldım ve Almanya'da 42 Berlin'in yoğun programlama eğitimi olan Piscine'e katıldım.
 
-Polonya'da Erasmus+ değişim programı kapsamında eğitim aldım. Almanya'da ise 42 Berlin yazılım okulunun yoğun, proje tabanlı programlama eğitim ve değerlendirme programı olan Piscine'e katıldım.
+Üniversitemin bilgi işlem biriminde İŞKUR programı kapsamında uygulamalı deneyim kazandım. Yazılım geliştirmeyi ve karşılaştığım sorunlara teknolojiyle çözüm üretmeyi seviyorum.
 
-Üniversitemin bilgi işlem birimindeki çalışma deneyimimin yanı sıra günlük hayatta karşılaştığım sorunlara ve ihtiyaçlara yönelik kişisel yazılım projeleri geliştiriyorum.
+Burada hem üniversite eğitimim sırasında hem de kendi ihtiyaçlarım doğrultusunda geliştirdiğim projeleri paylaşıyorum. Şu anda bilgilerimi uygulamaya dökebileceğim ve deneyim kazanabileceğim staj fırsatları arıyorum.
 
-Yazılım geliştirme, bilgisayar sistemleri ve veri tabanı uygulamalarıyla ilgileniyorum. Gerçek mühendislik projelerinde görev alabileceğim ve deneyim kazanabileceğim staj fırsatları arıyorum.
+## Projeler
 
-## Öne çıkan projeler
+### [IT Asset & Maintenance Management System](https://github.com/ersin-simsek/it-asset-maintenance-system/blob/main/README.tr.md)
 
-### [IT Asset & Maintenance Management System](https://github.com/ersin-simsek/it-asset-maintenance-system)
+Üniversitemin bilgi işlem biriminde çalışırken cihazların, onarımların ve bakımların kâğıt üzerinde takip edildiğini fark ettim. Bu süreci kolaylaştırmak için bu web uygulamasını geliştirdim. Proje, gerçek bir ihtiyaçtan yola çıkarak hazırladığım bağımsız bir portföy projesidir.  
+**Java, Spring Boot, React, PostgreSQL**
 
-Üniversitemin bilgi işlem biriminde gözlemlediğim bir süreçten yola çıkarak geliştirdiğim cihaz kabulü, arıza, onarım, bakım geçmişi ve yedek parça takip uygulaması.
+### [ErsinPro](https://github.com/ersin-simsek/ErsinPro-Launcher/blob/main/README.tr.md)
 
-Java 17, Spring Boot, React, PostgreSQL
+Android projektörümün arayüzü yavaş çalışıyordu ve reklam içeriyordu. Bu yüzden cihazım için hafif bir ana ekran uygulaması geliştirdim. Uygulamayı Android 9 ve 1 GB RAM'e sahip kendi cihazımda test ettim.  
+**Java, Android SDK**
 
-### [ErsinPro](https://github.com/ersin-simsek/ErsinPro-Launcher)
+### [BocekStudio](https://github.com/ersin-simsek/BocekStudio-Showcase/blob/main/README.tr.md)
 
-Kendi Android projektörüm için geliştirmeye başladığım, kumandayla kullanılabilen ve kişiselleştirilebilen hafif Android TV başlatıcısı.
+Eğitici videolar hazırlarken kesme, görüntü kalitesini artırma ve altyazı oluşturma işleri için farklı araçlar kullanıyordum. BocekStudio, bu adımları tek bir Windows uygulamasında bir araya getiriyor. Uygulamanın kaynak kodu özeldir; bu depo herkese açık bir tanıtım sayfasıdır.  
+**C#, WinForms, JavaScript, FFmpeg**
 
-Java, Android SDK
+### [Student Course Management System](https://github.com/ersin-simsek/student-course-management-system/blob/main/README.tr.md)
 
-### [BocekStudio](https://github.com/ersin-simsek/BocekStudio-Showcase)
+Polonya'daki Erasmus+ eğitimim sırasında veri tabanı dersi kapsamında geliştirdiğim, öğrenci, ders ve not yönetimini kapsayan proje.  
+**Oracle APEX, Oracle SQL, PL/SQL**
 
-Eğitici video hazırlarken kullandığım kesme, görüntü iyileştirme, altyazı ve toplu işleme adımlarını bir araya getiren Windows masaüstü uygulaması.
+### [MovieTracker](https://github.com/ersin-simsek/movie-tracker/blob/main/README.tr.md)
 
-C#, WinForms, JavaScript, FFmpeg, Real-ESRGAN
+Polonya'da aldığım web dersi kapsamında geliştirdiğim; film keşfetmeye, izleme listesi oluşturmaya ve puanlamaya yarayan proje. Veriler tarayıcıda saklanıyor.  
+**HTML, CSS, JavaScript** · [Canlı demo](https://ersin-simsek.github.io/movie-tracker/)
 
-### [Student Course Management System](https://github.com/ersin-simsek/student-course-management-system)
+## Eğitim
 
-Öğrenci, ders kaydı ve akademik sonuç yönetimi için Oracle APEX ile geliştirdiğim veri tabanı dersi projesi.
+- Mersin Üniversitesi — Bilgisayar Mühendisliği, 3. sınıf
+- Rzeszów University of Technology, Polonya — Erasmus+
+- 42 Berlin, Almanya — Piscine
 
-Oracle APEX, Oracle SQL, PL/SQL
+## Yetkinlikler
 
-### [MovieTracker](https://github.com/ersin-simsek/movie-tracker)
-
-Film keşfi, izleme listeleri ve puanlama için geliştirdiğim, verileri tarayıcıda saklayan duyarlı web dersi projesi.
-
-HTML, CSS, JavaScript, Local Storage · [Canlı demo](https://ersin-simsek.github.io/movie-tracker/)
-
-## Eğitim ve deneyim
-
-- Mersin Üniversitesi — Bilgisayar Mühendisliği, 09/2024 – devam ediyor
-- Rzeszów University of Technology, Polonya — Erasmus+, 09/2025 – 06/2026
-- 42 Berlin, Almanya — Piscine Programı, 02/2026 – 03/2026
-- Mersin Üniversitesi Bilgi İşlem Birimi — Teknik Destek Personeli (İŞKUR), 03/2025 – 06/2025
-- Lidya Enerji — Elektrik-Elektronik Mühendisliği Stajyeri, 08/2022 – 09/2022
-- Bursa Teknik Üniversitesi — Elektrik-Elektronik Mühendisliği eğitimi, 2018 – 2024. Ardından üniversite ve bölüm değişikliği
-
-## Teknik yetkinlikler
-
-- **Programlama** · C, Java, JavaScript, SQL, PL/SQL
-- **Yazılım geliştirme** · Spring Boot, React, REST APIs
-- **Veri tabanları** · PostgreSQL, Oracle Database, Oracle APEX
-- **Sistemler ve araçlar** · Windows, Linux (Ubuntu/WSL), Git, GitHub, ADB, Logcat
-- **Yapay zekâ destekli geliştirme** · OpenAI Codex
+- **Programlama** · Java, C, JavaScript, SQL, PL/SQL
+- **Geliştirme** · Spring Boot, React, REST API, Oracle APEX
+- **Araçlar** · Git, GitHub, PostgreSQL, ADB, Linux (Ubuntu/WSL)
 
 ## Diller
 
-Türkçe — ana dil · İngilizce — B2 (sertifikalı) · Almanca — A2 · Lehçe — A2
+Türkçe — ana dil · İngilizce — B2 · Almanca — A2 · Lehçe — A2
 
 ## İletişim
 

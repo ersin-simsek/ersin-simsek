@@ -2,66 +2,54 @@
 
 # Hi, I'm Ersin Şimşek
 
-I am a third-year Computer Engineering student at Mersin University, Türkiye.
+I'm a third-year Computer Engineering student at Mersin University in Türkiye. I studied in Poland through the Erasmus+ programme and participated in the Piscine, an intensive programming programme at 42 Berlin in Germany.
 
-I studied in Poland through the Erasmus+ exchange programme and participated in the Piscine, an intensive, project-based programming and assessment programme at 42 Berlin in Germany.
+I gained practical IT support experience at my university through an İŞKUR student programme. I enjoy developing software and using technology to solve problems I encounter.
 
-Alongside my practical experience in my university's IT department, I work on personal software projects inspired by problems and needs I encounter in everyday life.
+Here, I share projects I have worked on during my university studies and projects inspired by my own needs. I'm currently looking for internship opportunities where I can put my knowledge into practice and gain experience.
 
-My interests include software development, computer systems, database applications and technology-driven problem-solving. I am currently seeking internship opportunities where I can gain practical engineering experience and contribute to real projects.
-
-## Featured projects
+## Projects
 
 ### [IT Asset & Maintenance Management System](https://github.com/ersin-simsek/it-asset-maintenance-system)
 
-A web application for tracking equipment intake, faults, repairs, maintenance history and spare parts, inspired by a workflow I observed in my university’s IT department.
-
-Java 17, Spring Boot, React, PostgreSQL
+While working in the university IT department, I noticed that equipment, repairs and maintenance were tracked on paper. I built this web application to make that process easier. It is an independent portfolio project inspired by a real problem I observed.  
+**Java, Spring Boot, React, PostgreSQL**
 
 ### [ErsinPro](https://github.com/ersin-simsek/ErsinPro-Launcher)
 
-A lightweight Android TV launcher I started for my own Android projector, with remote-control navigation and customisation.
-
-Java, Android SDK
+The interface on my Android projector was slow and showed advertisements, so I developed a lightweight home screen for it. I tested it on my own device with Android 9 and 1 GB of RAM.  
+**Java, Android SDK**
 
 ### [BocekStudio](https://github.com/ersin-simsek/BocekStudio-Showcase)
 
-A Windows desktop application that brings trimming, enhancement, subtitles and batch processing into my educational video workflow.
-
-C#, WinForms, JavaScript, FFmpeg, Real-ESRGAN
+While preparing educational videos, I had to use several different tools for trimming, improving quality and creating subtitles. BocekStudio brings these steps together in one Windows application. The source code itself is private; this repository is a public showcase.  
+**C#, WinForms, JavaScript, FFmpeg**
 
 ### [Student Course Management System](https://github.com/ersin-simsek/student-course-management-system)
 
-An Oracle APEX course project for managing students, course enrolments and academic results.
-
-Oracle APEX, Oracle SQL, PL/SQL
+A database course project I developed during my Erasmus+ studies in Poland for managing students, courses and grades.  
+**Oracle APEX, Oracle SQL, PL/SQL**
 
 ### [MovieTracker](https://github.com/ersin-simsek/movie-tracker)
 
-A responsive web course project for discovering films, keeping watchlists and rating films. Activity is stored in the browser.
+A web course project from my time in Poland for discovering films, building watchlists and rating movies. Lists are stored in the browser.  
+**HTML, CSS, JavaScript** · [Live demo](https://ersin-simsek.github.io/movie-tracker/)
 
-HTML, CSS, JavaScript, Local Storage · [Live demo](https://ersin-simsek.github.io/movie-tracker/)
+## Education
 
-## Education and experience
+- Mersin University — Computer Engineering, 3rd year
+- Rzeszów University of Technology, Poland — Erasmus+
+- 42 Berlin, Germany — Piscine
 
-- Mersin University — Computer Engineering, 09/2024 – present
-- Rzeszów University of Technology, Poland — Erasmus+, 09/2025 – 06/2026
-- 42 Berlin, Germany — Piscine, 02/2026 – 03/2026
-- Mersin University IT Department — Technical Support Staff (İŞKUR), 03/2025 – 06/2025
-- Lidya Enerji — Electrical and Electronics Engineering Intern, 08/2022 – 09/2022
-- Bursa Technical University — studies in Electrical and Electronics Engineering, 2018 – 2024, followed by a transfer to a different university and degree programme
+## Skills
 
-## Technical skills
-
-- **Programming** · C, Java, JavaScript, SQL, PL/SQL
-- **Software development** · Spring Boot, React, REST APIs
-- **Databases** · PostgreSQL, Oracle Database, Oracle APEX
-- **Systems and tools** · Windows, Linux (Ubuntu/WSL), Git, GitHub, ADB, Logcat
-- **AI-assisted development** · OpenAI Codex
+- **Programming** · Java, C, JavaScript, SQL, PL/SQL
+- **Development** · Spring Boot, React, REST APIs, Oracle APEX
+- **Tools** · Git, GitHub, PostgreSQL, ADB, Linux (Ubuntu/WSL)
 
 ## Languages
 
-Turkish — native · English — B2 (certified) · German — A2 · Polish — A2
+Turkish — native · English — B2 · German — A2 · Polish — A2
 
 ## Contact
 

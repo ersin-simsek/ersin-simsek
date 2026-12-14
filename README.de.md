@@ -2,66 +2,54 @@
 
 # Hallo, ich bin Ersin Şimşek
 
-Ich studiere Computer Engineering im dritten Studienjahr an der Universität Mersin in der Türkei.
+Ich studiere Computer Engineering im dritten Studienjahr an der Universität Mersin in der Türkei. Im Rahmen des Erasmus+-Programms habe ich in Polen studiert. In Deutschland habe ich an der Piscine, einem intensiven Programmierprogramm von 42 Berlin, teilgenommen.
 
-Im Rahmen des Erasmus+-Programms habe ich in Polen studiert. Außerdem habe ich an der Piscine der 42 Berlin in Deutschland teilgenommen, einem intensiven, projektbasierten Programm zur Vermittlung und Bewertung von Programmierkenntnissen.
+Durch ein İŞKUR-Studentenprogramm habe ich praktische Erfahrungen in der IT-Abteilung meiner Universität gesammelt. Ich entwickle gerne Software und nutze Technologie, um Probleme aus meinem Alltag zu lösen.
 
-Neben meiner praktischen Erfahrung in der IT-Abteilung meiner Universität arbeite ich an eigenen Softwareprojekten, die aus konkreten Problemen und Anforderungen meines Alltags entstehen.
+Hier teile ich Projekte aus meinem Studium sowie eigene Projekte, die aus persönlichen Bedürfnissen entstanden sind. Zurzeit suche ich ein Praktikum, bei dem ich mein Wissen anwenden und praktische Erfahrungen sammeln kann.
 
-Meine Interessen liegen in der Softwareentwicklung, Computersystemen und Datenbankanwendungen. Derzeit suche ich Praktikumsmöglichkeiten, um praktische Erfahrungen zu sammeln und an realen technischen Projekten mitzuwirken.
+## Projekte
 
-## Ausgewählte Projekte
+### [IT Asset & Maintenance Management System](https://github.com/ersin-simsek/it-asset-maintenance-system/blob/main/README.de.md)
 
-### [IT Asset & Maintenance Management System](https://github.com/ersin-simsek/it-asset-maintenance-system)
+Während meiner Tätigkeit in der IT-Abteilung der Universität habe ich gesehen, dass Geräte, Reparaturen und Wartung auf Papier erfasst wurden. Ich habe diese Webanwendung entwickelt, um den Ablauf einfacher zu machen. Es handelt sich um ein eigenständiges Portfolio-Projekt zu einer realen Anforderung.  
+**Java, Spring Boot, React, PostgreSQL**
 
-Webanwendung zur Erfassung von Geräten, Störungen, Reparaturen, Wartungsverläufen und Ersatzteilen, inspiriert von einem Arbeitsablauf in der IT-Abteilung meiner Universität.
+### [ErsinPro](https://github.com/ersin-simsek/ErsinPro-Launcher/blob/main/README.de.md)
 
-Java 17, Spring Boot, React, PostgreSQL
+Die Oberfläche meines Android-Projektors war langsam und zeigte Werbung. Deshalb habe ich einen schlanken Startbildschirm für mein Gerät entwickelt. Ich habe ihn auf meinem eigenen Gerät mit Android 9 und 1 GB RAM getestet.  
+**Java, Android SDK**
 
-### [ErsinPro](https://github.com/ersin-simsek/ErsinPro-Launcher)
+### [BocekStudio](https://github.com/ersin-simsek/BocekStudio-Showcase/blob/main/README.de.md)
 
-Ein schlanker Android-TV-Launcher, den ich für meinen eigenen Android-Projektor begonnen habe. Er lässt sich per Fernbedienung steuern und anpassen.
+Bei der Vorbereitung von Lernvideos musste ich verschiedene Programme zum Schneiden, zur Bildverbesserung und für Untertitel nutzen. BocekStudio führt diese Schritte in einer Windows-Anwendung zusammen. Der Quellcode ist privat; dieses Repository ist eine öffentliche Projektvorstellung.  
+**C#, WinForms, JavaScript, FFmpeg**
 
-Java, Android SDK
+### [Student Course Management System](https://github.com/ersin-simsek/student-course-management-system/blob/main/README.de.md)
 
-### [BocekStudio](https://github.com/ersin-simsek/BocekStudio-Showcase)
+Ein Datenbank-Kursprojekt aus meinem Erasmus+-Studium in Polen zur Verwaltung von Studierenden, Kursen und Noten.  
+**Oracle APEX, Oracle SQL, PL/SQL**
 
-Windows-Desktopanwendung, die Schnitt, Bildverbesserung, Untertitel und Stapelverarbeitung für meine Lernvideos zusammenführt.
+### [MovieTracker](https://github.com/ersin-simsek/movie-tracker/blob/main/README.de.md)
 
-C#, WinForms, JavaScript, FFmpeg, Real-ESRGAN
+Ein Web-Kursprojekt aus Polen, mit dem man Filme entdecken, Merklisten erstellen und Filme bewerten kann. Die Daten werden im Browser gespeichert.  
+**HTML, CSS, JavaScript** · [Live-Demo](https://ersin-simsek.github.io/movie-tracker/)
 
-### [Student Course Management System](https://github.com/ersin-simsek/student-course-management-system)
+## Ausbildung
 
-Ein Kursprojekt in Oracle APEX zur Verwaltung von Studierenden, Kursanmeldungen und Studienleistungen.
+- Universität Mersin — Computer Engineering, drittes Studienjahr
+- Rzeszów University of Technology, Polen — Erasmus+
+- 42 Berlin, Deutschland — Piscine
 
-Oracle APEX, Oracle SQL, PL/SQL
+## Kenntnisse
 
-### [MovieTracker](https://github.com/ersin-simsek/movie-tracker)
-
-Eine responsive Webanwendung aus einem Studienkurs für Filmsuche, Merklisten und Bewertungen. Die Daten bleiben im Browser.
-
-HTML, CSS, JavaScript, Local Storage · [Live-Demo](https://ersin-simsek.github.io/movie-tracker/)
-
-## Ausbildung und Erfahrung
-
-- Universität Mersin — Computer Engineering, seit 09/2024
-- Rzeszów University of Technology, Polen — Erasmus+, 09/2025 – 06/2026
-- 42 Berlin, Deutschland — Piscine, 02/2026 – 03/2026
-- IT-Abteilung der Universität Mersin — Technischer Support (İŞKUR), 03/2025 – 06/2025
-- Lidya Enerji — Praktikum in Elektrotechnik und Elektronik, 08/2022 – 09/2022
-- Technische Universität Bursa — Studium der Elektrotechnik und Elektronik, 2018 – 2024, anschließend Hochschul- und Studiengangwechsel
-
-## Technische Kenntnisse
-
-- **Programmierung** · C, Java, JavaScript, SQL, PL/SQL
-- **Softwareentwicklung** · Spring Boot, React, REST APIs
-- **Datenbanken** · PostgreSQL, Oracle Database, Oracle APEX
-- **Systeme und Werkzeuge** · Windows, Linux (Ubuntu/WSL), Git, GitHub, ADB, Logcat
-- **KI-gestützte Entwicklung** · OpenAI Codex
+- **Programmierung** · Java, C, JavaScript, SQL, PL/SQL
+- **Entwicklung** · Spring Boot, React, REST-API, Oracle APEX
+- **Werkzeuge** · Git, GitHub, PostgreSQL, ADB, Linux (Ubuntu/WSL)
 
 ## Sprachen
 
-Türkisch — Muttersprache · Englisch — B2 (zertifiziert) · Deutsch — A2 · Polnisch — A2
+Türkisch — Muttersprache · Englisch — B2 · Deutsch — A2 · Polnisch — A2
 
 ## Kontakt
 
