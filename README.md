@@ -4,9 +4,7 @@
 
 I'm a third-year Computer Engineering student at Mersin University in Türkiye. I studied in Poland through the Erasmus+ programme and participated in the Piscine, an intensive programming programme at 42 Berlin in Germany.
 
-I gained practical IT support experience at my university through an İŞKUR student programme. I enjoy developing software and using technology to solve problems I encounter.
-
-Here, I share projects I have worked on during my university studies and projects inspired by my own needs. I'm currently looking for internship opportunities where I can put my knowledge into practice and gain experience.
+I worked in IT support at my university through the İŞKUR student programme. I'm looking for an internship in software development or IT systems.
 
 ## Projects
 

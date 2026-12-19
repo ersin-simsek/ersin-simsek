@@ -4,9 +4,7 @@
 
 Ich studiere Computer Engineering im dritten Studienjahr an der Universität Mersin in der Türkei. Im Rahmen des Erasmus+-Programms habe ich in Polen studiert. In Deutschland habe ich an der Piscine, einem intensiven Programmierprogramm von 42 Berlin, teilgenommen.
 
-Durch ein İŞKUR-Studentenprogramm habe ich praktische Erfahrungen in der IT-Abteilung meiner Universität gesammelt. Ich entwickle gerne Software und nutze Technologie, um Probleme aus meinem Alltag zu lösen.
-
-Hier teile ich Projekte aus meinem Studium sowie eigene Projekte, die aus persönlichen Bedürfnissen entstanden sind. Zurzeit suche ich ein Praktikum, bei dem ich mein Wissen anwenden und praktische Erfahrungen sammeln kann.
+Über das İŞKUR-Studierendenprogramm habe ich im IT-Support meiner Universität gearbeitet. Ich suche ein Praktikum in der Softwareentwicklung oder im Bereich IT-Systeme.
 
 ## Projekte
 

@@ -4,9 +4,7 @@
 
 Mersin Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Polonya'da Erasmus+ kapsamında eğitim aldım ve Almanya'da 42 Berlin'in yoğun programlama eğitimi olan Piscine'e katıldım.
 
-Üniversitemin bilgi işlem biriminde İŞKUR programı kapsamında uygulamalı deneyim kazandım. Yazılım geliştirmeyi ve karşılaştığım sorunlara teknolojiyle çözüm üretmeyi seviyorum.
-
-Burada hem üniversite eğitimim sırasında hem de kendi ihtiyaçlarım doğrultusunda geliştirdiğim projeleri paylaşıyorum. Şu anda bilgilerimi uygulamaya dökebileceğim ve deneyim kazanabileceğim staj fırsatları arıyorum.
+İŞKUR öğrenci programı kapsamında üniversitemin bilgi işlem biriminde çalıştım. Yazılım geliştirme veya bilgi sistemleri alanında staj arıyorum.
 
 ## Projeler
 
