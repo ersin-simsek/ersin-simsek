@@ -11,7 +11,7 @@ Ich studiere Computer Engineering im dritten Studienjahr an der Universität Mer
 ### [IT Asset & Maintenance Management System](https://github.com/ersin-simsek/it-asset-maintenance-system/blob/main/README.de.md)
 
 Während meiner Tätigkeit in der IT-Abteilung der Universität habe ich gesehen, dass Geräte, Reparaturen und Wartung auf Papier erfasst wurden. Ich habe diese Webanwendung entwickelt, um den Ablauf einfacher zu machen. Es handelt sich um ein eigenständiges Portfolio-Projekt zu einer realen Anforderung.  
-**Java, Spring Boot, React, PostgreSQL**
+**Java, Spring Boot, React, PostgreSQL** · [Live-Demo öffnen](https://ersin-simsek.github.io/it-asset-maintenance-system/)
 
 ### [ErsinPro](https://github.com/ersin-simsek/ErsinPro-Launcher/blob/main/README.de.md)
 

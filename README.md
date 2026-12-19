@@ -11,7 +11,7 @@ I worked in IT support at my university through the İŞKUR student programme. I
 ### [IT Asset & Maintenance Management System](https://github.com/ersin-simsek/it-asset-maintenance-system)
 
 While working in the university IT department, I noticed that equipment, repairs and maintenance were tracked on paper. I built this web application to make that process easier. It is an independent portfolio project inspired by a real problem I observed.  
-**Java, Spring Boot, React, PostgreSQL**
+**Java, Spring Boot, React, PostgreSQL** · [Try the live demo](https://ersin-simsek.github.io/it-asset-maintenance-system/)
 
 ### [ErsinPro](https://github.com/ersin-simsek/ErsinPro-Launcher)
 
