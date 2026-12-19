@@ -11,7 +11,7 @@ Mersin Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Polony
 ### [IT Asset & Maintenance Management System](https://github.com/ersin-simsek/it-asset-maintenance-system/blob/main/README.tr.md)
 
 Üniversitemin bilgi işlem biriminde çalışırken cihazların, onarımların ve bakımların kâğıt üzerinde takip edildiğini fark ettim. Bu süreci kolaylaştırmak için bu web uygulamasını geliştirdim. Proje, gerçek bir ihtiyaçtan yola çıkarak hazırladığım bağımsız bir portföy projesidir.  
-**Java, Spring Boot, React, PostgreSQL**
+**Java, Spring Boot, React, PostgreSQL** · [Canlı demoyu dene](https://ersin-simsek.github.io/it-asset-maintenance-system/)
 
 ### [ErsinPro](https://github.com/ersin-simsek/ErsinPro-Launcher/blob/main/README.tr.md)
 
